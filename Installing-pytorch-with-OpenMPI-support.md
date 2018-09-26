@@ -21,7 +21,7 @@ Next, install pytorch by cloning the repo and running
 python setup.py install
 ```
 
-If you get a gcc version error, install gcc-7 (7.3 worked for me and run)
+If you get a gcc version error, install gcc-7 (7.3 worked for me) and run
 ```
 CC=gcc-7 CXX=g++-7 python setup.py install
 ```
